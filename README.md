@@ -1,0 +1,1 @@
+This repository houses my master's thesis, submitted as part of my studies at Trinity College Dublin.  The work focuses on the Quantum Game of Life.  For full reproducibility and transparency, I've also included the Mathematica notebook used to perform the computations and validate the framework presented in the thesis.
